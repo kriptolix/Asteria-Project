@@ -32,8 +32,64 @@ fast, themeable static site.
 
 ## Installation
 
+Install Asteria SSG using pip:
+
 ```bash
-pip install asteria-ssg[watch]
+pip install "asteria-ssg[watch]"
+```
+
+The `[watch]` option enables automatic browser reloading when your content or templates change.
+
+### Optional: Using a virtual environment
+
+If you prefer to isolate your project dependencies, you can use a Python virtual environment.
+
+1. **Create a virtual environment inside your project directory:**
+
+   ```bash
+   python -m venv .venv
+   ```
+
+2. **Activate it:**
+
+   * **Linux / macOS:**
+
+     ```bash
+     source .venv/bin/activate
+     ```
+
+   * **Windows (PowerShell):**
+
+     ```powershell
+     .venv\Scripts\Activate.ps1
+     ```
+
+3. **Install Asteria SSG:**
+
+   ```bash
+   pip install "asteria-ssg[watch]"
+   ```
+
+> **Important:** Whenever you want to use Asteria SSG within this project, you must first navigate to the project directory and activate its virtual environment. This ensures that Python uses the dependencies installed in that environment.
+
+For example:
+
+```bash
+cd my-project
+source .venv/bin/activate
+```
+
+On Windows (PowerShell):
+
+```powershell
+cd my-project
+.venv\Scripts\Activate.ps1
+```
+
+To leave the virtual environment, run:
+
+```bash
+deactivate
 ```
 
 ## Quick start
